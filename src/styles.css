@@ -1,8 +1,12 @@
 @import "tailwindcss" source(none);
 @source "../src";
 @import "tw-animate-css";
+<<<<<<< HEAD
 
 @custom-variant dark (&:is(.dark *));
+=======
+/* Source  */
+>>>>>>> 04eb111 ( 30/12/2026)
 
 @theme inline {
   --font-display: "Fraunces", Georgia, serif;
